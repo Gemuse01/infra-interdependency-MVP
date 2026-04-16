@@ -1,0 +1,25 @@
+﻿infra_i,infra_j,di_score,source
+침수 방지시설,배수펌프,7.2245,Table2-inspired
+침수 방지시설,협력체계,5.5822,Table2-inspired
+침수 방지시설,유출수문,4.8864,Table2-inspired
+침수 방지시설,홍수조절지,3.5353,Table2-inspired
+유출수문,홍수조절지,2.9455,Table2-inspired
+역류방지시설,홍수조절지,2.0985,Table2-inspired
+침수 방지시설,연락체계,1.7866,Table2-inspired
+침수 방지시설,안내방송,1.7866,Table2-inspired
+침수 방지시설,상시적인 비상연락망,1.7866,Table2-inspired
+침수 방지시설,사고 유형별 대응체계,1.7855,Table2-inspired
+유출수문,배수펌프,1.7851,Table2-inspired
+배수펌프,홍수조절지,1.5511,Table2-inspired
+역류방지시설,배수펌프,1.2054,Table2-inspired
+유출수문,예보체계,1.167,Table2-inspired
+협력체계,배수펌프,1.1322,Table2-inspired
+안내방송,홍수조절지,1.0152,Table2-inspired
+상시적인 비상연락망,홍수조절지,1.0152,Table2-inspired
+사고 유형별 대응체계,홍수조절지,1.0152,Table2-inspired
+펌프장,하수관로,0.88,synthetic
+집수정,배수펌프,0.95,synthetic
+물막이판,지상 침수 경보 센서,0.73,synthetic
+경보방송 시설,대피 방송체계,0.81,synthetic
+공공하수도시설,공공하수처리시설,0.69,synthetic
+우수조정지,홍수조절지,0.92,synthetic
